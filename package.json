@@ -1,0 +1,27 @@
+{
+  "name": "email-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered email assistant agent with Claude, supports Gmail, Outlook, and Yahoo Mail",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "watch": "node src/watcher.js",
+    "auth:gmail": "node src/auth/gmail-auth.js",
+    "auth:outlook": "node src/auth/outlook-auth.js",
+    "auth:yahoo": "node src/auth/yahoo-auth.js"
+  },
+  "keywords": ["email", "ai", "claude", "assistant", "gmail", "outlook", "yahoo"],
+  "author": "benshkme",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "@azure/identity": "^4.13.1",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^17.4.2",
+    "google-auth-library": "^10.7.0",
+    "googleapis": "^173.0.0",
+    "imapflow": "^1.4.0",
+    "nodemailer": "^8.0.10"
+  }
+}
